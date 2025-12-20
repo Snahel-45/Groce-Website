@@ -1,6 +1,6 @@
 {
   
-  "homepage": "https://Snahel-45.github.io/Grocery-Website",
+  "homepage": "https://Snahel-45.github.io/React-GroceTime",
   
   "name": "grocetime",
   
@@ -35,6 +35,9 @@
   "dependencies": {
   
     
+  "@tailwindcss/vite": "^4.1.18",
+  
+    
   "react": "^18.2.0",
   
     
@@ -47,7 +50,10 @@
   "react-router-dom": "^7.11.0",
   
     
-  "swiper": "^12.0.3"
+  "swiper": "^12.0.3",
+  
+    
+  "tailwindcss": "^4.1.18"
   
   },
   
